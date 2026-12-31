@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>도면포켓</title>
+<meta name="description" content="휴대폰으로 보는 캐드 도면 앱. 누르면 바로 받아집니다. 무료, 안드로이드폰용.">
+<link rel="canonical" href="https://domyeonpocket.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="도면포켓">
+<meta property="og:title" content="도면포켓">
+<meta property="og:description" content="측량만 안 되는 포켓 안에 GPS!! 누르면 앱이 바로 받아집니다. 무료, 안드로이드폰용">
+<meta property="og:url" content="https://domyeonpocket.github.io/">
+<meta property="og:image" content="https://domyeonpocket.github.io/og.jpg?v=1.7.2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1316">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+/* Title: letters taken from Black Han Sans, Copyright 2015 The Black Han Sans Project Authors, SIL Open Font License 1.1 (OFL.txt) */
+@font-face{font-family:Title;src:url(data:font/woff2;base64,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)}
+:root{color-scheme:light;--ink:#0b0e10;--y:#ffe31a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:var(--ink);font:500 17px/1.55 "SamsungOneKorean","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+section,footer{padding:34px max(22px,calc(50vw - 240px))}
+h1,h2,.go{font-family:Title,sans-serif;font-weight:400}
+h1{font-size:clamp(68px,22vw,104px);line-height:1;letter-spacing:-.045em}
+h2{font-size:38px;line-height:1.1;letter-spacing:-.03em;margin-bottom:18px}
+b{font-weight:800}
+#top{background:#0e1316 50% 0/36px 36px;background-image:linear-gradient(#1c262b 1.5px,transparent 1.5px),linear-gradient(90deg,#1c262b 1.5px,transparent 1.5px);color:#fff;text-align:center;padding-top:30px;padding-bottom:38px;overflow:hidden}
+#art{display:block;width:min(218px,56vw);height:auto;margin:0 auto 4px;overflow:visible}
+.lead{color:var(--y);font-weight:800;font-size:21px;letter-spacing:-.03em;margin:8px 0 22px}
+.go{display:flex;align-items:center;justify-content:center;min-height:82px;border-radius:16px;background:var(--y);color:var(--ink);font-size:46px;letter-spacing:-.035em;text-decoration:none;padding:8px 14px 2px;touch-action:manipulation}
+.go:active{background:#e6cb00}a:focus-visible{outline:4px solid #19d8ff;outline-offset:3px}
+#say{font-weight:700;font-size:18px;line-height:1.45;margin-top:18px}
+#plain{display:inline-block;color:#fff;font-weight:700;margin-top:10px;padding:10px;text-underline-offset:4px}
+.fine{color:#a9b6bb;font-size:15px;margin-top:10px}
+#qr{width:212px;margin:0 auto;background:#fff;border-radius:16px;padding:16px}#qr svg{display:block;width:100%;height:auto}
+[hidden]{display:none!important}
+#how{background:var(--y)}
+ol{list-style:none;counter-reset:n;display:grid;gap:20px}
+ol li{counter-increment:n;position:relative;padding-left:58px;min-height:44px}
+ol li::before{content:counter(n);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--y);font:900 22px/42px "SamsungOneKorean","Noto Sans KR",sans-serif;text-align:center}
+ol b{display:block;font-size:20px;line-height:1.35;margin-bottom:2px}
+nav{display:grid;gap:10px;margin-top:28px}nav a{display:block;border-radius:12px;background:var(--ink);color:#fff;font-weight:800;padding:14px 18px;text-decoration:none}
+dl{display:grid;gap:18px}dt{font-weight:800;font-size:19px;line-height:1.35;margin-bottom:3px}
+.path{display:block;margin-top:8px;font-weight:800}
+#care{border-top:8px solid var(--ink)}
+footer{background:#0e1316;color:#c3cdd1;font-size:15px;padding-bottom:46px}footer p+p{margin-top:8px}footer b{color:#fff}
+@media(prefers-reduced-motion:no-preference){.in #sheet{animation:in .85s cubic-bezier(.2,.9,.25,1.12) .15s both}@keyframes in{from{transform:translateY(-34px)}to{transform:none}}}
+</style>
+</head>
+<body>
+<section id="top">
+<svg id="art" viewBox="22 17 64 71" role="img" aria-label="도면이 꽂힌 주머니"><g transform="translate(54 55.4) scale(.91) translate(-54 -54)"><g id="sheet"><g transform="rotate(-8 54 56)"><path d="M34.5 22H64.5L74.5 32V61H34.5Z" fill="#0e1316"/><clipPath id="s"><path d="M34.5 22H64.5L74.5 32V61H34.5Z"/></clipPath><g clip-path="url(#s)" fill="none"><path d="M68 66C67.5 51 60.5 45.8 54 40.2S42.6 30 42 14" stroke="#1ee041" stroke-width="13.6"/><path d="M68 66C67.5 51 60.5 45.8 54 40.2S42.6 30 42 14" stroke="#0e1316" stroke-width="9.4"/><path d="M68 66C67.5 51 60.5 45.8 54 40.2S42.6 30 42 14" stroke="#ff3030" stroke-width="2.4" stroke-dasharray="6.4 2.2"/></g><circle cx="54.2" cy="40.4" r="7" fill="#0e1316"/><circle cx="54.2" cy="40.4" r="4.9" fill="#19d8ff"/><path d="M64.5 22V32H74.5Z" fill="#0e1316"/><path d="M34.5 22H64.5L74.5 32V61H34.5ZM64.5 22V32H74.5" fill="none" stroke="#fff" stroke-width="2.7" stroke-linejoin="round"/></g></g><path d="M29.5 50H78.5V71.2Q78.5 74 76 75.2L56.6 84.4Q54 85.6 51.4 84.4L32 75.2Q29.5 74 29.5 71.2Z" fill="#0e1316" stroke="#ffe31a" stroke-width="3.2" stroke-linejoin="round"/><path d="M33.2,55.2L74.8,55.2" stroke="#ffe31a" stroke-width="1.8" stroke-dasharray="4.767 2.6" fill="none"/><path d="M34.2,59.4L34.2,69.4" stroke="#ffe31a" stroke-width="1.8" stroke-dasharray="3.700 2.6" fill="none"/><path d="M73.8,59.4L73.8,69.4" stroke="#ffe31a" stroke-width="1.8" stroke-dasharray="3.700 2.6" fill="none"/><path d="M36.2,72.9L52.7,80.7" stroke="#ffe31a" stroke-width="1.8" stroke-dasharray="4.350 2.6" fill="none"/><path d="M71.8,72.9L55.3,80.7" stroke="#ffe31a" stroke-width="1.8" stroke-dasharray="4.350 2.6" fill="none"/></g></svg>
+<h1>도면포켓</h1>
+<p class="lead">측량만 안 되는 포켓 안에 GPS</p>
+<a class="go" id="get" href="domyeonpocket.apk?v=1.7.2" download="도면포켓.apk">앱 받기</a>
+<div id="qr" hidden><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" class="segno"><path class="qrline" stroke="#0b0e10" d="M0 0.5h7m3 0h2m2 0h1m3 0h2m2 0h7m-29 1h1m5 0h1m3 0h2m4 0h1m1 0h1m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m2 0h2m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m5 0h2m2 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m10 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h5m2 0h2m2 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h3m1 0h1m1 0h4m1 0h1m-21 1h1m2 0h1m1 0h2m1 0h5m1 0h1m1 0h1m3 0h2m1 0h1m-24 1h3m2 0h1m3 0h1m2 0h2m1 0h4m1 0h3m2 0h1m2 0h1m-28 1h3m2 0h3m2 0h1m1 0h3m3 0h1m1 0h1m1 0h5m-28 1h1m1 0h1m2 0h1m1 0h5m1 0h1m2 0h1m2 0h1m4 0h1m1 0h2m-28 1h2m3 0h2m1 0h1m5 0h4m2 0h4m1 0h1m1 0h2m-29 1h3m1 0h2m2 0h2m1 0h6m2 0h3m-22 1h2m1 0h2m1 0h3m1 0h1m2 0h2m1 0h3m1 0h2m2 0h5m-29 1h3m2 0h1m1 0h1m2 0h3m2 0h1m1 0h1m4 0h1m1 0h2m1 0h1m-28 1h1m2 0h1m1 0h2m2 0h1m1 0h1m1 0h1m3 0h1m2 0h2m5 0h1m-26 1h2m1 0h1m1 0h1m1 0h3m1 0h3m2 0h1m2 0h3m1 0h1m2 0h1m-29 1h1m1 0h3m1 0h7m1 0h1m6 0h1m1 0h1m3 0h2m-27 1h4m4 0h2m2 0h1m2 0h3m1 0h1m2 0h1m2 0h2m-29 1h1m2 0h4m5 0h1m2 0h2m3 0h5m1 0h1m-19 1h4m2 0h1m2 0h1m1 0h2m3 0h1m1 0h3m-29 1h7m3 0h1m1 0h1m3 0h3m1 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m3 0h4m-28 1h1m1 0h3m1 0h1m4 0h1m3 0h4m1 0h5m3 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h3m5 0h2m1 0h6m-28 1h1m1 0h3m1 0h1m3 0h5m4 0h3m2 0h3m1 0h1m-29 1h1m5 0h1m7 0h2m1 0h1m1 0h3m1 0h1m3 0h1m-28 1h7m1 0h8m1 0h1m2 0h1m2 0h3m1 0h1"/></svg></div>
+<p id="say" aria-live="polite">안드로이드폰에서 누르면 앱 파일이 받아집니다.</p>
+<a id="plain" href="domyeonpocket.apk?v=1.7.2" download="도면포켓.apk" hidden>여기서 바로 받기</a>
+<p class="fine">무료, 안드로이드 7 이상, 6 MB</p>
+</section>
+<section id="how">
+<h2>받은 다음</h2>
+<ol>
+<li><b>도면포켓.apk를 누릅니다</b>화면 위를 쓸어내리면 알림에 있습니다. 없으면 ‘내 파일’의 다운로드에 있습니다.</li>
+<li><b>설치를 허용합니다</b>‘출처를 알 수 없는 앱’이 나오면 설정을 눌러 허용을 켜고 돌아옵니다.</li>
+<li><b>설치를 누릅니다</b>앱 검사를 권하면 검사하고 설치하세요. 주머니 모양 아이콘이 생기면 끝입니다.</li>
+</ol>
+<nav><a href="how.png">사용법 보기</a><a href="key.png">위성사진, 지적도 켜는 법</a></nav>
+</section>
+<section id="stuck">
+<h2>막히면</h2>
+<dl>
+<div><dt>‘유해할 수 있는 파일’이라고 나올 때</dt><dd>크롬이 앱 파일마다 띄우는 안내입니다. ‘다운로드’를 누르면 받아집니다.</dd></div>
+<div><dt>갤럭시에서 설치가 차단될 때</dt><dd>아래 기능을 잠시 끄고 설치한 다음 다시 켜세요.<span class="path">설정 &gt; 보안 및 개인정보 보호 &gt; 보안 위험 자동 차단</span></dd></div>
+</dl>
+</section>
+<section id="care">
+<h2>쓰기 전에</h2>
+<dl>
+<div><dt>측량, 측설, 검측에 쓰지 마세요</dt><dd>휴대폰 GPS는 보통 3~10 m 틀립니다.</dd></div>
+<div><dt>시공 전에 꼭 다시 확인하세요</dt><dd>길이, 면적, 레벨은 원본 도면과 측량기로 확인해야 합니다.</dd></div>
+<div><dt>보증이 없는 무료 앱입니다</dt><dd>앱의 값만 믿고 시공해서 생긴 손해는 책임지지 않습니다.</dd></div>
+</dl>
+</section>
+<footer>
+<p><b>제작자 이석우</b></p>
+<p>위치와 도면을 모으지 않습니다. 위성사진과 지적도에는 브이월드에서 각자 받는 무료 인증키가 필요합니다.</p>
+<p>공개 소프트웨어(GPL-3.0)이고 소스는 앱 안에 있습니다. DWG는 오토데스크의 상표이며, 이 앱은 오토데스크와 관계가 없습니다.</p>
+</footer>
+<script>
+(function () {
+  var ua = navigator.userAgent, $ = function (i) { return document.getElementById(i); }, get = $('get'), say = $('say'), plain = $('plain'), me = document.documentElement;
+  var android = /Android/i.test(ua), apple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var L = [[/KAKAOTALK/i, '카카오톡'], [/Instagram/i, '인스타그램'], [/Barcelona/i, '스레드'], [/FBAN|FBAV|FB_IAB/i, '페이스북'], [/NAVER\(inapp|NaverSearchApp|NaverCafe/i, '네이버'], [/DaumApps|DaumCafe/i, '다음'], [/BAND\//i, '밴드'], [/ Line\//i, '라인'], [/; ?wv\)/i, '']], app = null, i;
+  for (i = 0; i < L.length && app === null; i++) if (L[i][0].test(ua)) app = L[i][1];
+  var here = location.href.replace(/[?#][\s\S]*$/, ''), second = /[?&]in=1/.test(location.search);
+  function off(url) { me.setAttribute('data-went', url); location.href = url; }
+  function seen(k) { try { if (sessionStorage.getItem(k)) return true; sessionStorage.setItem(k, 1); } catch (e) { /* no storage */ } return false; }
+
+  if (apple) { say.textContent = '아이폰에는 깔 수 없습니다. 안드로이드폰에서 이 주소를 열어 주세요.'; get.hidden = true; return; }
+  if (!android) { get.hidden = true; $('qr').hidden = false; say.textContent = '휴대폰 카메라로 찍으면 앱이 받아집니다.'; plain.textContent = '이 컴퓨터에 파일로 받기'; plain.hidden = false; return; }
+  me.className = 'in';
+
+  if (app !== null) { // inside another app files are not handed out: go on in Chrome
+    var kakao = app === '카카오톡', url = kakao ? 'kakaotalk://web/openExternal?url=' + encodeURIComponent(here) : 'intent://' + here.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(here + '?in=1') + ';end';
+    get.href = url; get.removeAttribute('download'); get.textContent = '크롬에서 받기'; plain.hidden = false;
+    say.textContent = (app ? app + ' 안에서는 ' : '여기서는 ') + '파일이 안 받아질 수 있습니다. 위 단추를 누르면 크롬에서 바로 받아집니다.';
+    if (app && !second && !seen('went')) setTimeout(function () { off(url); }, 250);
+    return;
+  }
+  function start() { get.textContent = '다시 받기'; say.textContent = '받는 중입니다. ‘다운로드’를 물으면 누르고, 안 받아지면 위 단추를 누르세요.'; }
+  get.addEventListener('click', start);
+  if (!seen('got')) { say.textContent = '앱을 받습니다.'; window.addEventListener('load', function () { setTimeout(function () { get.click(); }, 500); }); } else get.textContent = '다시 받기';
+})();
+</script>
+</body>
+</html>
